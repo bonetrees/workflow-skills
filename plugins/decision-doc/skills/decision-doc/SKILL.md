@@ -168,7 +168,7 @@ When the work the doc was gathering decisions for is done, add a final round tha
 - results of any checks or tests;
 - assumptions you took (unanswered questions, judgment calls), each correctable, with a corrections box.
 
-Mark every row in the log Decided or Assumed. The doc then reads top to bottom as the history of the decisions: log, questions, answers, follow-ups, outcome.
+Mark every row in the log Decided, Assumed or Superseded. The doc then reads top to bottom as the history of the decisions: log, questions, answers, follow-ups, outcome.
 
 ## Example
 
