@@ -1,0 +1,14 @@
+{
+  "name": "bonetrees",
+  "description": "Claude skills for structured, multi-round work with AI",
+  "owner": {
+    "name": "Sim"
+  },
+  "plugins": [
+    {
+      "name": "decision-doc",
+      "source": "./plugins/decision-doc",
+      "description": "Collect decisions and feedback in a Claude Doc: dropdowns with a recommended option, notes boxes, comment threads, a running decision log, and follow-up rounds. Questions mode and review mode."
+    }
+  ]
+}

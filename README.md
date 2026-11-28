@@ -1,2 +1,38 @@
 # workflow-skills
-A repo containing useful analysis and workflow related skills
+
+Claude skills for structured, multi-round work with AI.
+
+## Install
+
+**In the Claude app (web, desktop, mobile):** open **Customize → Plugins → Add marketplace**, paste `https://github.com/bonetrees/workflow-skills`, then install the plugin you want.
+
+**In Claude Code:**
+
+```
+/plugin marketplace add bonetrees/workflow-skills
+/plugin install decision-doc@bonetrees
+```
+
+## Skills
+
+### Decision Doc
+
+When Claude needs decisions or feedback from you that need context to answer, or that are worth keeping a record of, it puts them in a Claude Doc instead of asking in chat.
+
+- Each question sits next to its context and Claude's recommendation, with a dropdown to answer and a notes box for the nuance
+- Hard-to-undo choices (spending money, deleting data) are flagged
+- Highlight any line and comment @Claude to talk it through in that thread
+- A running decision log at the top shows where things stand
+- Review mode: react to Claude's findings or recommendations with Agree, Agree with changes, Disagree, or Discuss
+
+Answer in any order and type `done`. Claude acts on every answer, updates the log, and adds the next round to the same doc. Quick clarifications still happen in chat.
+
+<!-- Add a screenshot here, e.g. ![Decision Doc example](docs/decision-doc-example.png) -->
+
+**Works best in the Claude app**, where Claude Docs is available. Where it isn't (for example the API), the skill falls back to asking its questions in chat.
+
+**Sharing note:** anyone you share a decision doc with for editing or commenting can change the decisions in it. Claude treats the session owner's answers as the decisions and treats comments from anyone else as input.
+
+## License
+
+[Apache 2.0](LICENSE)
