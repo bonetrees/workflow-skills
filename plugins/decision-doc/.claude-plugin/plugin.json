@@ -1,6 +1,6 @@
 {
   "name": "decision-doc",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "Collect decisions and feedback in a Claude Doc: dropdowns with a recommended option, notes boxes, comment threads, a running decision log, and follow-up rounds. Questions mode and review mode.",
   "author": {
     "name": "Sim"
