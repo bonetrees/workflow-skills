@@ -29,7 +29,7 @@ Answer in any order and type `done`. Claude acts on every answer, updates the lo
 
 <!-- Add a screenshot here, e.g. ![Decision Doc example](docs/decision-doc-example.png) -->
 
-**Works best in the Claude app**, where Claude Docs is available. Where it isn't (for example the API), the skill falls back to asking its questions in chat.
+**Works best in the Claude app**, where Claude Docs is available. Where it isn't (for example the API, or an incognito chat in the app), the skill falls back to asking its questions in chat.
 
 **Sharing note:** Claude treats everything in a decision doc as your answer, so share it only with people you'd let decide for you. Comments and "done" from anyone but the session owner count as input, and in a doc others have joined, Claude confirms hard-to-undo picks with you in chat first.
 
