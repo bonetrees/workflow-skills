@@ -1,0 +1,31 @@
+name: Validate plugins
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # The repo root holds the marketplace manifest; each plugin's own
+      # manifest and skills live under plugins/. Validate both.
+      - name: Validate marketplace
+        run: npx --yes @anthropic-ai/claude-code plugin validate --strict .
+
+      - name: Validate each plugin
+        run: |
+          for dir in plugins/*/; do
+            echo "::group::$dir"
+            npx --yes @anthropic-ai/claude-code plugin validate --strict "$dir"
+            echo "::endgroup::"
+          done
