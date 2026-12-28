@@ -153,7 +153,7 @@ A decision the owner reaches in a thread counts as an answer, the same as a drop
 
 When work resumes in a new session (from a handoff note, or because the person says you're picking up where you left off) and a decision doc may already exist for it, read `references/continuing-sessions.md` and reopen that doc instead of starting a new one.
 
-When a session ends with work still to continue, record the doc's link **and the revision you last read** in the handoff note, so the next session can tell what changed since.
+When a session ends with work still to continue, record the doc's link, **the revision you last read** and whether the doc is shared in the handoff note, so the next session can tell what changed since and whether the shared-doc rules apply.
 
 ## Closing the loop
 
@@ -163,7 +163,7 @@ When the work the doc was gathering decisions for is done, add a final round tha
 - results of any checks or tests;
 - assumptions you took (unanswered questions, judgment calls), each correctable, with a corrections box.
 
-Mark every row in the log Decided, Assumed or Superseded. The doc then reads top to bottom as the history of the decisions: log, questions, answers, follow-ups, outcome.
+Mark every row in the log Decided, Assumed or Superseded. Before closing, ask about any row that's still Open, and leave it Open if it stays unanswered. The doc then reads top to bottom as the history of the decisions: log, questions, answers, follow-ups, outcome.
 
 ## Examples
 

@@ -9,4 +9,4 @@ When work resumes in a new session (from a carry-forward or handoff note, or bec
 3. **Read "Decisions so far" and the newest round first.** A new session holds no copy of the doc, so a read of only the changes would miss existing decisions and the question numbering. Then, if the handoff note has a revision, read the changes since it to find what's new; otherwise read the rest only as needed. Note unanswered questions, open threads, and answers that haven't been acted on yet. Do the same after the conversation has been compacted. From then on, read only the changes.
 4. **Carry on in the same doc.** Act on new answers, reply to open threads, and add the next round, continuing the question numbering.
 
-When a session ends with work still to continue, the handoff note records the doc's link **and the revision you last read**, so the next session can tell what changed since.
+When a session ends with work still to continue, the handoff note records the doc's link, **the revision you last read** and whether the doc is shared, so the next session can tell what changed since and whether the shared-doc rules apply.
