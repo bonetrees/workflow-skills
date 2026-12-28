@@ -29,3 +29,13 @@ jobs:
             npx --yes @anthropic-ai/claude-code plugin validate --strict "$dir"
             echo "::endgroup::"
           done
+
+      # Anthropic's directory checks (needs Claude Code v2.1.305+). With
+      # --strict, directory warnings such as a missing icon also fail.
+      - name: Directory checks for each plugin
+        run: |
+          for dir in plugins/*/; do
+            echo "::group::$dir"
+            npx --yes @anthropic-ai/claude-code plugin validate --strict --profile directory "$dir"
+            echo "::endgroup::"
+          done
