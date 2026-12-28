@@ -29,7 +29,7 @@ There are two modes:
 - **Questions mode:** Claude needs choices made before it can continue.
 - **Review mode:** Claude is handing over a set of assertions, findings or recommendations, and the person's reaction matters even if nobody asked for it. Examples: a review of their work, a proposed plan, the conclusions of an analysis. Use review mode instead of listing recommendations in chat and hoping for a reply.
 
-If Claude Docs isn't available, say so in one line. Then ask four or fewer questions with the multiple-choice question card, or more than four as a numbered list in chat, one decision per item, each with Claude's recommendation.
+If Claude Docs isn't available, say so in one line and use the same mode in chat: number the items, give each one Claude's recommendation or reasoning, and ask for a pick or response on each.
 
 ## Building the doc
 
