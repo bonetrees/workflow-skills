@@ -2,12 +2,12 @@
 
 Part of the decision-doc skill. Read this when SKILL.md points here.
 
-A round from a planning task:
+A round from a planning task, after the person asked Claude to choose for them while they were away:
 
 ```
 ## Round 2
 
-Two follow-ups from your round 1 answers, and the assumptions I took.
+Two follow-ups from your round 1 answers, and the assumption I took while you were away.
 
 ### Q8. How long a window should the daily report cover?
 

@@ -25,7 +25,7 @@ When Claude hands you a review or recommendations on your work, or needs decisio
 - A running decision log at the top shows where things stand
 - Review mode: react to Claude's findings or recommendations with Agree, Agree with changes, Disagree, or Discuss
 
-Answer in any order and type `done`. Claude acts on every answer, updates the log, and adds the next round to the same doc. Quick clarifications still happen in chat.
+Answer in any order and type `done`. Claude acts on every answer, updates the log, and adds the next round to the same doc. If you skip something, Claude points you to it instead of guessing. Quick clarifications still happen in chat.
 
 <!-- Add a screenshot here, e.g. ![Decision Doc example](docs/decision-doc-example.png) -->
 
